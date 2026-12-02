@@ -7,6 +7,19 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-03
+
+0.1.7 was tagged but never reached PyPI: its release run reached the publish
+step, and PyPI's token exchange answered `invalid-publisher` (no trusted
+publisher matched the OIDC claims from `scitex-ai/scitex-pd`). 0.1.8 ships the
+0.1.7 changes plus the entries below.
+
+### Fixed
+- Release CI: test, build and publish run through the shared `scitex-ai/.github`
+  sif-exec action. Job scratch goes under `RUNNER_TEMP`, and the CI SIF is
+  pinned by path and SHA256.
+
+### Changed
 - Make the `from_xyz` example executable with expected shape, pivot value and zero-filled cell output.
 - Describe `find_indi` results as original index labels, retaining string and tuple labels rather than promising integer row positions.
 - Preserve row membership checks when pandas extension arrays cannot represent a condition candidate, including Arrow-backed strings.
