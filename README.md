@@ -181,7 +181,7 @@ The umbrella package's `scitex.pd` import path is preserved via a
 the umbrella with `pip install scitex[pd]` to use as
 `scitex.pd` (Python) or `scitex pd ...` (CLI).
 
->Four Freedoms for Research
+>Four Freedoms for Scientific Research
 >
 >0. The freedom to **run** your research anywhere — your machine, your terms.
 >1. The freedom to **study** how every step works — from raw data to final manuscript.
